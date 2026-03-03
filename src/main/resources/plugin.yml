@@ -1,0 +1,6 @@
+name: resize
+version: '1.0-SNAPSHOT'
+main: notnekodev.resize.Resize
+api-version: '1.21'
+authors: [ Nekodev ]
+description: Resize your player
